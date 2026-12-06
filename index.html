@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mayank - Resume</title>
+  <style>
+    @page {
+      size: letter;
+      margin: 0.45in 0.5in;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: "Computer Modern Serif", "Latin Modern Roman", "Times New Roman", Times, serif;
+      font-size: 10.2pt;
+      line-height: 1.32;
+      color: #000;
+      background: #f3f4f6;
+      padding: 24px 12px;
+    }
+    .actions {
+      max-width: 8.5in;
+      margin: 0 auto 12px auto;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .btn {
+      display: inline-block;
+      padding: 7px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: 6px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid #d1d5db;
+      background: #fff;
+      color: #111827;
+      transition: background 0.15s ease;
+    }
+    .btn:hover {
+      background: #f9fafb;
+    }
+    .btn-primary {
+      background: #1d4ed8;
+      border-color: #1d4ed8;
+      color: #fff;
+    }
+    .btn-primary:hover {
+      background: #1e40af;
+    }
+    .page {
+      max-width: 8.5in;
+      margin: 0 auto;
+      background: #fff;
+      padding: 0.45in 0.5in;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    }
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+      .actions {
+        display: none;
+      }
+      .page {
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+    }
+    @media (max-width: 640px) {
+      .page {
+        padding: 20px 16px;
+      }
+      .row, .proj-header, .cert-row {
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+    }
+    a {
+      color: #000;
+      text-decoration: underline;
+    }
+    a.social-link {
+      color: #0000ee;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+    .header h1 {
+      font-size: 23pt;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 3px;
+    }
+    .contact {
+      font-size: 9.8pt;
+    }
+    .section {
+      margin-top: 9px;
+    }
+    .section-title {
+      font-size: 11.5pt;
+      font-weight: 400;
+      font-variant: small-caps;
+      letter-spacing: 0.4px;
+      border-bottom: 0.8pt solid #000;
+      padding-bottom: 1px;
+      margin-bottom: 5px;
+    }
+    .summary-text {
+      font-size: 9.8pt;
+      text-align: left;
+    }
+    .entry {
+      margin-left: 10px;
+      margin-bottom: 4px;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .edu-school {
+      font-weight: 700;
+      font-size: 10.2pt;
+    }
+    .edu-loc {
+      font-size: 10pt;
+    }
+    .edu-degree {
+      font-style: italic;
+      font-size: 9.6pt;
+    }
+    .edu-date {
+      font-style: italic;
+      font-size: 9.6pt;
+    }
+    .skills-list {
+      margin-left: 10px;
+      font-size: 9.8pt;
+      line-height: 1.38;
+    }
+    .skills-list div {
+      margin-bottom: 1px;
+    }
+    .proj-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-left: 10px;
+      margin-top: 4px;
+      font-size: 10pt;
+    }
+    .proj-title {
+      font-weight: 700;
+    }
+    .proj-stack {
+      font-style: italic;
+    }
+    ul.bullets {
+      margin-left: 28px;
+      margin-top: 2px;
+      margin-bottom: 4px;
+      font-size: 9.7pt;
+    }
+    ul.bullets li {
+      margin-bottom: 2px;
+    }
+    .cert-list {
+      margin-left: 10px;
+      font-size: 9.8pt;
+    }
+    .cert-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="actions">
+    <button class="btn" type="button" onclick="window.print()">Print</button>
+    <a class="btn btn-primary" href="Mayank%20-%202400971520105.pdf" download="Mayank_Resume.pdf">Download PDF</a>
+  </div>
+
+  <div class="page">
+    <div class="header">
+      <h1>MAYANK</h1>
+      <div class="contact">
+        +91-9675357312 |
+        <a href="mailto:mayankkumar13101@gmail.com">mayankkumar13101@gmail.com</a> |
+        <a class="social-link" href="https://www.linkedin.com/in/mayank-kumar-b4b167416" target="_blank" rel="noopener noreferrer">LinkedIn</a> |
+        <a class="social-link" href="https://github.com/mayankkumar678901-hub" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Summary</div>
+      <p class="summary-text">
+        A motivated Computer Science (Artificial Intelligence) undergraduate with a strong foundation in Java, Python, and object-oriented programming. Experienced in building full-stack web applications, relational database schemas, and algorithmic search and NLP pipelines through academic coursework and projects. Seeking to leverage backend and AI/ML skills in a Software Engineering or AI/ML internship to build production-facing software.
+      </p>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Education</div>
+      <div class="entry">
+        <div class="row">
+          <span class="edu-school">Galgotias College of Engineering and Technology</span>
+          <span class="edu-loc">Greater Noida, UP</span>
+        </div>
+        <div class="row">
+          <span class="edu-degree">B.Tech, Computer Science Engineering (Artificial Intelligence), AKTU; CGPA: 7.0/10.0</span>
+          <span class="edu-date">Expected Graduation Jun 2028</span>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="row">
+          <span class="edu-school">Kanha Makhan Public School</span>
+          <span class="edu-loc">Mathura, UP</span>
+        </div>
+        <div class="row">
+          <span class="edu-degree">CBSE (Class XII); Score: 70.2%</span>
+          <span class="edu-date">2023</span>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="row">
+          <span class="edu-school">Kanha Makhan Public School</span>
+          <span class="edu-loc">Mathura, UP</span>
+        </div>
+        <div class="row">
+          <span class="edu-degree">CBSE (Class X); Score: 73.6%</span>
+          <span class="edu-date">2021</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Technical Skills</div>
+      <div class="skills-list">
+        <div><strong>Languages:</strong> Java, Python, HTML5, CSS3</div>
+        <div><strong>Frameworks/Libraries:</strong> Flask, Bootstrap, NLTK</div>
+        <div><strong>Databases/Cloud:</strong> SQLite</div>
+        <div><strong>Tools:</strong> Git, GitHub, VS Code</div>
+        <div><strong>Concepts:</strong> Data Structures &amp; Algorithms (DSA), OOP, System Design, Operating Systems, DBMS, Computer Networks, Machine Learning, NLP</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Projects</div>
+
+      <div class="proj-header">
+        <div>
+          <span class="proj-title">Smart Campus Lost &amp; Found Platform</span> |
+          <span class="proj-stack">Python, Flask, SQLite, HTML5, CSS3, Bootstrap</span>
+        </div>
+        <div><a class="social-link" href="https://github.com/mayankkumar678901-hub" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+      </div>
+      <ul class="bullets">
+        <li>Engineered a full-stack campus web portal allowing students and staff to securely report, search, and reclaim misplaced items.</li>
+        <li>Implemented a smart matching backend algorithm querying database records by category, date range, and location, automatically ranking closest keyword matches at the top.</li>
+        <li>Designed relational SQLite schemas and REST endpoints for item logging, status tracking, and claim verification, paired with a responsive Bootstrap and CSS3 interface.</li>
+      </ul>
+
+      <div class="proj-header">
+        <div>
+          <span class="proj-title">AI Sentiment &amp; Text Intelligence Pipeline</span> |
+          <span class="proj-stack">Python, NLP, Regex, NLTK, Machine Learning</span>
+        </div>
+        <div><a class="social-link" href="https://github.com/mayankkumar678901-hub" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+      </div>
+      <ul class="bullets">
+        <li>Built an end-to-end text processing engine utilizing regex pattern matching, tokenization, and stop-word elimination for clean input representation.</li>
+        <li>Trained and evaluated a sentiment classification model to analyze text inputs and predict sentiment polarities.</li>
+        <li>Maintained modular, test-driven code with comprehensive edge-case handling across variable-length user inputs.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Certifications</div>
+      <div class="cert-list">
+        <div class="cert-row">
+          <span>&bull; <strong>Database Management System Part - 1</strong> &ndash; Infosys Springboard</span>
+          <span>2026</span>
+        </div>
+        <div class="cert-row">
+          <span>&bull; <strong>Programming Fundamentals using Python</strong> &ndash; Infosys Springboard</span>
+          <span>2026</span>
+        </div>
+        <div class="cert-row">
+          <span>&bull; <strong>CSS (Basic) &amp; Problem Solving (Basic)</strong> &ndash; HackerRank</span>
+          <span>2026</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
